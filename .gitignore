@@ -1,0 +1,15 @@
+# Virtual environments
+venv/
+env/
+job_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Note: data/*.csv and models/*.pkl are intentionally NOT ignored —
+# this project ships pre-computed sample data and trained models so it
+# runs end-to-end without API keys, same as the original US version.

@@ -1,0 +1,31 @@
+city,state,tier,cost_of_living_index
+Mumbai,Maharashtra,X,145
+Delhi,Delhi,X,122
+Bengaluru,Karnataka,X,118
+Gurugram,Haryana,X,125
+Chennai,Tamil Nadu,X,100
+Kolkata,West Bengal,X,95
+Hyderabad,Telangana,X,105
+Pune,Maharashtra,X,108
+Ahmedabad,Gujarat,X,90
+Jaipur,Rajasthan,Y,80
+Lucknow,Uttar Pradesh,Y,75
+Chandigarh,Chandigarh,Y,95
+Nagpur,Maharashtra,Y,78
+Indore,Madhya Pradesh,Y,76
+Coimbatore,Tamil Nadu,Y,80
+Kochi,Kerala,Y,88
+Vadodara,Gujarat,Y,82
+Surat,Gujarat,Y,85
+Visakhapatnam,Andhra Pradesh,Y,78
+Bhopal,Madhya Pradesh,Y,72
+Patna,Bihar,Y,68
+Bhubaneswar,Odisha,Z,70
+Ranchi,Jharkhand,Z,65
+Raipur,Chhattisgarh,Z,66
+Dehradun,Uttarakhand,Z,75
+Guwahati,Assam,Z,72
+Mysuru,Karnataka,Z,74
+Nashik,Maharashtra,Z,76
+Vijayawada,Andhra Pradesh,Z,70
+Jodhpur,Rajasthan,Z,68
