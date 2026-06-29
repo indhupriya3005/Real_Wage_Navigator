@@ -1,4 +1,4 @@
-# 🪙 Real-Wage Career Calculator — India Edition
+# 🪙 Real-Wage Career Calculator
 
 ### *Don't just chase the highest salary. Chase the highest value.*
 
